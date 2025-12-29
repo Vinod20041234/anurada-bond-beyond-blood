@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Anurada – A Bond Beyond Blood</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<audio id="bgm" loop>
+  <source src="assets/audio/music.mp3" type="audio/mpeg">
+</audio>
+<button class="music-btn" onclick="toggleMusic()">🎵</button>
+
+<section class="hero">
+  <div class="overlay">
+    <h1>Anurada</h1>
+    <h2>A Bond Beyond Blood</h2>
+    <p>Some bonds are chosen by destiny</p>
+  </div>
+</section>
+
+<section class="timeline">
+  <div class="event">
+    <span class="date">24 March 2025</span>
+    <h3>The First Meet</h3>
+    <p>Travelling to Bangalore for VTU Youth Fest. A stranger turned into family.</p>
+  </div>
+  <div class="event">
+    <span class="date">VTU Youth Fest</span>
+    <h3>Talent & Courage</h3>
+    <p>On stage, fearless. In heart, graceful.</p>
+  </div>
+  <div class="event">
+    <span class="date">Journey</span>
+    <h3>Memories</h3>
+    <p>Laughs, bus rides, night lights and endless smiles.</p>
+  </div>
+</section>
+
+<section class="gallery">
+  <h2>Memories Gallery</h2>
+  <div class="grid">
+    <img src="assets/images/1.jpg" onclick="openLightbox(this.src)">
+    <img src="assets/images/2.jpg" onclick="openLightbox(this.src)">
+    <img src="assets/images/3.jpg" onclick="openLightbox(this.src)">
+    <img src="assets/images/4.jpg" onclick="openLightbox(this.src)">
+  </div>
+</section>
+
+<div id="lightbox" onclick="closeLightbox()">
+  <img id="lightbox-img">
+</div>
+
+<section class="quote">
+  <p>Nan muddu tangi. Nan bangara. Nan puttu kandamma 💛</p>
+</section>
+
+<footer>
+  <p>With love, forever — Vinod</p>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
